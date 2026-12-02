@@ -67,6 +67,7 @@ end
 vim.keymap.set('n', '<Leader>fo',  wrap_telescope_fn('oldfiles'))             -- 'o' -> '^O'/old
 vim.keymap.set('n', '<Leader>ff',  wrap_telescope_fn('find_files'))           -- 'f' -> 'files'
 vim.keymap.set('n', '<Leader>fs',  wrap_telescope_fn('live_grep', grep_args)) -- 's' -> 'string'
+vim.keymap.set('n', '<Leader>fb',  wrap_telescope_fn('buffers'))              -- 'b' -> 'buffers'
 
 -- 'g' -> 'git'
 vim.keymap.set('n', '<Leader>fgf', wrap_telescope_fn('git_files'))            -- 'f' -> 'files'
