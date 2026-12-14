@@ -4,10 +4,6 @@
       "rev": "edefef779ab08ce1a4a404713e3012b0d202bd35",
       "src": "https://github.com/catppuccin/nvim"
     },
-    "copilot.vim": {
-      "rev": "a12fd5672110c8aa7e3c8419e28c96943ca179be",
-      "src": "https://github.com/github/copilot.vim"
-    },
     "fileline.nvim": {
       "rev": "c116aa8dd7aa7e1db6938f872285e598dc9ee00b",
       "src": "https://github.com/lewis6991/fileline.nvim"
