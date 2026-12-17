@@ -35,6 +35,19 @@ o.inccommand = 'split'
 -- enable project-specific configs. these are safe, see `:h trust`
 o.exrc = true
 
+-- unloads the buffer when its last window is closed
+--
+-- pros:
+-- * detaches lsp servers from the buffer (but not from the neovim)
+-- * frees memory occupied by the buffer
+--
+-- cons:
+-- * undo history is lost
+--
+-- mixed:
+-- * does not allow to go to a definition in the last window whose buffer is modified
+o.hidden = false
+
 -- fuzzy search is awesome. menuone allows to see the docs for the only option available
 vim.opt.completeopt:append('menuone,fuzzy')
 
