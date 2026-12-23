@@ -119,6 +119,7 @@ setup_lsp_handlers {
 
 vim.lsp.enable {
     'clangd',
+    'kotlin_lsp',
     'lua_ls',
     'pyright',
     'rust_analyzer',
