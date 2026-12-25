@@ -15,6 +15,9 @@ for _, name in ipairs { 'Ai', 'AI' } do
             -- `:terminal` honors modifiers itself (`:tab Ai`, `:vert Ai`, `:botright Ai`, ...).
             -- Without one it reuses the current window, like plain `:terminal`.
             -- `g:ai_args` is a list of default arguments, those given to the command come after them
+            --
+            -- NOTE: `:terminal` expands `%`, `#`, etc. in both (see `:h cmdline-special`),
+            -- use `\%` and `\#` for the literal characters
             local args = vim.list_extend({ cli_cmd }, vim.g.ai_args or {})
             vim.cmd.terminal { args = vim.list_extend(args, opts.fargs), mods = opts.smods }
             vim.keymap.set('t', '<Esc>', vim.cmd.stopinsert, { buffer = true })
