@@ -4,7 +4,8 @@ for _, name in ipairs { 'Ai', 'AI' } do
         name,
         function(opts)
             -- Read on every call, so `:let g:ai_cmd = '...'` applies right away
-            local cli_cmd = vim.g.ai_cmd or 'claude'
+            -- `executable()` does not expand `~` and `$VAR`, so do it here
+            local cli_cmd = vim.fs.normalize(vim.g.ai_cmd or 'claude')
 
             if vim.fn.executable(cli_cmd) == 0 then
                 vim.notify(('`%s` is not executable'):format(cli_cmd), vim.log.levels.ERROR)
